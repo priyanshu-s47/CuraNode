@@ -1,50 +1,36 @@
-# <img src="https://giphy.com" width="35" /> CuraNode — Enterprise Healthcare Security Framework
+# 🧬 CuraNode — Enterprise Healthcare Security Framework
 
-<p align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+CuraNode is a robust, microservices-ready healthcare backend engine engineered to enforce absolute data privacy and cryptographic integrity for clinical records. Architected strictly via autonomous development methodologies, this framework removes all reliance on boilerplate automation to establish high-integrity server-side execution paths.
 
 ---
 
-## ⚡ Project Overview
-
-**CuraNode** is a robust microservices-ready healthcare backend engine engineered to enforce absolute data privacy and cryptographic integrity for clinical records. Architected strictly via autonomous development methodologies, this platform removes all reliance on pre-generated logic blocks to establish true enterprise-level backend execution paths.
-
-> 🛠️ **Development Node Status:** `ACTIVE_ASYNC_BUILD`. The ecosystem is expanding iteratively, continuously integrating modular authentication layers and automated test configurations.
+## ⚡ Project Node Status
+- **Current Lifecycle State:** `ACTIVE_ASYNC_BUILD`
+- **Ecosystem Phase:** Iteratively expanding modular authentication blocks and planning automated test execution pipelines.
 
 ---
 
 ## ⚙️ Technical Architecture & Ecosystem
 
-<p align="left">
-  <img src="https://vercel.app" alt="Top Langs" />
-</p>
-
-- **Core Runtime Layer:** Java JDK 17+ / Spring Boot 3.x Ecosystem
-- **Query Communication Protocols:** Spring GraphQL (Decoupled Schemas)
-- **Data Persistence Matrix:** PostgreSQL Relational Engine
-- **Object-Relational Mapping (ORM):** Spring Data JPA / Hibernate Core Lifecycle
-- **Security Protocols:** BCrypt Cryptographic Hashing / Stateful Spring Security Filters
+### 💻 Core Engine Parameters
+- **Runtime Environment:** Java (JDK 17+) / Spring Boot 3.x System Context
+- **Communication Protocol:** Spring GraphQL (Decoupled Enterprise Schemas)
+- **Data Persistence Layer:** PostgreSQL Relational Database Engine
+- **Data Access Mapping (ORM):** Spring Data JPA / Hibernate Core Lifecycle
+- **Security Infrastructure:** BCrypt Cryptographic Token Hashing / Spring Security 6 Filter Chains
 
 ---
 
-## 🚀 Microservice Engineering Matrix (Implemented Modules)
+## 🚀 Implemented Architectural Modules
 
 ### 🔑 Cryptographic Credential Protection
-Integrates custom context `BCryptPasswordEncoder` beans inside the service infrastructure. Incoming explicit passwords are interceptively hashed using heavy work-factors prior to persistence, ensuring standard production immunity.
+Integrates custom context `BCryptPasswordEncoder` beans within the active service layer. Incoming plain credentials are interceptively transformed into cryptographic hash sequences before database commit routines, ensuring strict persistence layer safety.
 
-### 🛡️ Decoupled Filter Chains
-Implements a completely autonomous implementation of the web `SecurityFilterChain`. Overrides typical fallback verification patterns using clean declarative lambdas to open essential diagnostic routes while isolating processing endpoints.
+### 🛡️ Decoupled Filter Configurations
+Overacts default security controls by registering a custom configuration of the system `SecurityFilterChain`. Leverages concise functional lambda blocks to open explicit registration paths while completely isolating downstream operational endpoints.
 
-### 🗄️ Relational Scheme Hardening
-Leverages explicit database structural controls with automated schema runtime adjustments (`ddl-auto=update`). Safely resolves keywords and handles entity parameters natively inside the PostgreSQL data layer.
+### 🗄️ Relational Schema Isolation
+Enforces total data structure management with automated table compilation policies (`ddl-auto=update`). Safely abstracts backend query schemas natively inside the isolated PostgreSQL environment.
 
 ---
 
@@ -63,7 +49,7 @@ Leverages explicit database structural controls with automated schema runtime ad
     )
   }
   ```
-- **Backend Lifecycle Execution:** Evaluates parameters -> Hashes credentials via BCrypt -> Generates explicit identity keys -> Commits to PostgreSQL structure.
+- **Execution Workflow:** Intercepts parameters -> Hashes plain credentials via BCrypt -> Allocates unique primary identifiers -> Persists data record to PostgreSQL.
 
 ---
 
@@ -76,15 +62,13 @@ Leverages explicit database structural controls with automated schema runtime ad
 
 ---
 
-## 🎨 Open-Source Contribution & Visual Enhancement
+## 🎨 Open-Source Contribution Matrix
 
-Collaborative optimization is highly encouraged in this ecosystem. If you specialize in designing fluid data-binding interfaces, refining algorithmic query execution blocks, or establishing structural security layers, you are invited to demonstrate your architectural capabilities here.
+Collaborative optimization is highly encouraged in this ecosystem. If you specialize in designing functional interface nodes, structural query adjustments, or optimizing authorization filters, you are invited to showcase your development capabilities here.
 
-1. Fork the framework registry.
-2. Initialize your descriptive feature node: `git checkout -b feature/advanced-logic`
-3. Execute a detailed Pull Request highlighting your structural changes.
+1. Fork the framework repository.
+2. Initialize an isolated feature block: `git checkout -b feature/advanced-logic`
+3. Execute a descriptive Pull Request clearly highlighting your structural changes.
 
 ---
-<p align="center">
-  Proudly engineered for modern architectural stability. 💻⚡
-</p>
+*Engineered for modern technical scalability, structural modularity, and operational durability.*
