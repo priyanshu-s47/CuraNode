@@ -33,4 +33,9 @@ public class UserController {
         return service.registerUser(newUser);
     }
 
+    @MutationMapping
+    public String loginUser(@Argument String email , @Argument String password){
+        return service.loginUser(email,password);
+    }
+
 }

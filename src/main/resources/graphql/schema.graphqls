@@ -5,8 +5,21 @@ type Users {
     role : String!
 }
 
+type Appointment{
+    id: ID!
+    appointmentDate:String!
+    status:String!
+    patient:Users!
+    doctor:Users!
+}
+
 type Mutation {
+
     registerUser(name:String! , email:String! , password:String! , role:String!) : String
+
+    loginUser(email:String! , password:String!):String!
+
+    bookAppointment(patientId : ID! ,  doctorId:ID! , appointmentDate : String!):String!
 }
 
 type Query{
