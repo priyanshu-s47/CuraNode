@@ -10,4 +10,5 @@ public class CuraNodeApplication {
 		SpringApplication.run(CuraNodeApplication.class, args);
 	}
 
+
 }
