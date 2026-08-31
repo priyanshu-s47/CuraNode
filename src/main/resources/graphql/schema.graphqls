@@ -1,0 +1,14 @@
+type Users {
+    id: ID!
+    name: String!
+    email : String!
+    role : String!
+}
+
+type Mutation {
+    registerUser(name:String! , email:String! , password:String! , role:String!) : String
+}
+
+type Query{
+    ping : String
+}
