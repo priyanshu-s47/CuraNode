@@ -26,6 +26,7 @@ public class SecurityConfig {
                 .csrf(csrf-> csrf.disable())
                 //block for locking and unlocking URLs
                 .authorizeHttpRequests(auth-> auth
+                        .requestMatchers("/auth", "/web-login", "/web-register").permitAll()
                         .anyRequest().permitAll()
                 );
         return http.build();// Returning the Security chain after building
